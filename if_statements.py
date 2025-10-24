@@ -7,3 +7,15 @@ if book_type.lower() == "adventure":
 
 # This message is always displayed
 print("\nFinished reading book.")
+
+# Ask the user for an activity
+activity = input("Please enter the activity to be performed.\n")
+
+# Normalise input to lowercase so 'Calculate' or 'CALCULATE' also match
+if activity.lower() == "calculate":
+    print("\nPerforming calculations...")
+else:
+    print("\nPerforming activity...")
+
+# Final message always shown
+print("\nActivity completed!")
